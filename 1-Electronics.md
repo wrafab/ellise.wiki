@@ -29,3 +29,4 @@ AC, or alternating current, changes direction as it flows, and can be found in h
 DC, or direct current, always flows in the same direction, and can be found in battery powered circuits.
 
 ### Images
+![](https://github.com/wrafab/ellise/blob/gh-pages/20180109_144318.jpg)
