@@ -4,7 +4,7 @@
 
 ![](https://github.com/wrafab/ellise/blob/gh-pages/20180115_113704.jpg)
 
-#SparkFun Inventors Kit
+# SparkFun Inventors Kit
 
 ![](https://github.com/wrafab/ellise/blob/gh-pages/20180117_091217.jpg)
 ![](https://github.com/wrafab/ellise/blob/gh-pages/20180117_091922.jpg)
