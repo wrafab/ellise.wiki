@@ -3,7 +3,7 @@
 ### Voice Controller
 
 ![](https://github.com/wrafab/ellise/blob/gh-pages/20180227_104631.jpg)
-![](https://github.com/wrafab/ellise/blob/gh-pages/schem1.jpg)
+![](https://github.com/wrafab/ellise/blob/gh-pages/schem1.png)
 
 ### Clock
 
