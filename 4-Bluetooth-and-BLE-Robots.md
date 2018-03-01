@@ -1,7 +1,11 @@
-Bluetooth and BLE Robots
+## Bluetooth and BLE Robots
 
+### Projects
+Blueooth Smart Switch
 ![](https://github.com/wrafab/ellise/blob/gh-pages/BLE1.jpg)
 ![](https://github.com/wrafab/ellise/blob/gh-pages/BLE2.jpg)
+Bluetooth Lock
 ![](https://github.com/wrafab/ellise/blob/gh-pages/BLE3.jpg)
 ![](https://github.com/wrafab/ellise/blob/gh-pages/BLE4.jpg)
+Bluetooth Neopixel Ring
 ![](https://github.com/wrafab/ellise/blob/gh-pages/BLE5.jpg)
