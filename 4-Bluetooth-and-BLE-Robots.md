@@ -12,3 +12,6 @@ Bluetooth Lock
 ![](https://github.com/wrafab/ellise/blob/gh-pages/BLE4.jpg)
 Bluetooth Neopixel Ring
 ![](https://github.com/wrafab/ellise/blob/gh-pages/BLE5.jpg)
+
+### Robot
+![](https://github.com/wrafab/ellise/blob/gh-pages/20180227_114424.jpg)
