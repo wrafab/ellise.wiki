@@ -1,5 +1,8 @@
 ## Bluetooth and BLE Robots
 
+### How it Works
+
+
 ### Projects
 Blueooth Smart Switch
 ![](https://github.com/wrafab/ellise/blob/gh-pages/BLE1.jpg)
