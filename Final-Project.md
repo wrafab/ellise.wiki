@@ -10,3 +10,7 @@ Initially, we tried 3D printing the pieces.  However, due to the plastic expandi
 The Body:
 
 Herbert's body is a flower pot, built around a milled plate.  This milled plate allowed for the hip servos to be mounted, and held the Arduino and wiring for the servos, moisture sensor, and solar cell.
+
+The Brains:
+
+The code of our robot was entirely Finn (He knew what he was doing).
