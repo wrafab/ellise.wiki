@@ -1,1 +1,0 @@
-FarmBot.io, Food Computer and Hyrdoponics
