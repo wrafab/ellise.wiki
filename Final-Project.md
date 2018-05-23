@@ -1,4 +1,4 @@
-## Herb-ert
+## _Herb_ert
 
 For our final project, Finn and I made Herbert.  Herbert is a walking, screaming flowerpot that follows the sun and tells you when he needs to be watered. Unfortunately, we were unable to complete Herbert due to time.
 
